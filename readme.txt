@@ -5,7 +5,7 @@ Tags: sales-report, sales-by-state, easy-digital-downloads, edd, analytics
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -101,6 +101,9 @@ Use the [WordPress.org support forum](https://wordpress.org/support/plugin/sales
 
 == Changelog ==
 
+= 1.0.3 =
+* Fixed: sorting the report by an amount from highest to lowest showed the lowest first, and the other way round.
+
 = 1.0.2 =
 * Improved: the plugin no longer checks its report table on every page load, so it adds no database queries to the front end or admin once set up.
 
@@ -111,6 +114,9 @@ Use the [WordPress.org support forum](https://wordpress.org/support/plugin/sales
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Fixes the sort direction of the amount columns.
 
 = 1.0.2 =
 Faster: no report table checks on every page load.
